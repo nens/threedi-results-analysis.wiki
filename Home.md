@@ -30,7 +30,7 @@ The toolbox contains several custom scripts:
 
 ### Side views
 
-Currently side views only work if you have loaded a Spatialite _and_ a netCDF (see [Adding data sources](https://github.com/nens/threedi-qgis-plugin/wiki#adding-datasources)). Extra note: for now side views only work for pipes.
+Currently side views only work if you have loaded a Spatialite _and_ a netCDF (see [Adding data sources](#adding-datasources)). Extra note: for now side views only work for pipes.
 
 1. Click on the side view button to open the side view tool. This will generate the necessary layers. 
 2. Click on **Kies sideview traject** and click on the pipes. You can select a start and end location now and the tool will draw a path.
