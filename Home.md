@@ -1,5 +1,10 @@
 3Di Toolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information about 3Di see: http://www.3di.nu/
 
+## Installation
+
+Releases of the plugin are available at the Lizard QGIS repository. To add the plugin open QGIS and via the menu bar go to `Plugins > Manage And Install Plugins... > Settings`. Add the repo ``https://plugins.lizard.net/`` and reload. Install the plugin by selecting ThreeDiToolbox. New versions of the plugin are upgradeable via the same menu.
+
+
 ## How to use
 
 ![threeditoolbox_icons_menu](https://github.com/nens/threedi-qgis-plugin/blob/master/wiki/threeditoolbox_icons_menu.png)
