@@ -12,8 +12,10 @@ For most use cases you will want to add datasources. To do so click on the 'add 
 
 ### Graph
 
-The graph tool is for visualizing timeseries. Click on the tool to open it in a dock. You can now select features on the map if you have an active layer and add them to the graph tool. Multiple features are supported. The following layers are supported:
+The graph tool is for visualizing timeseries. Click on the tool to open it in a dock. You can now select features on the map if you have an active layer and add them to the graph. Multiple features are supported. The following layers are supported:
 
 * the network layers generated from the netCDF
 * v2 views
 * (sewerage views)
+
+The graph tool uses pyqtgraph. This means it has built-in support for adjusting the axes and also for exporting to various formates. Right-click on the graph to see the options.
