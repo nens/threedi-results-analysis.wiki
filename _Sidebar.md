@@ -1,0 +1,1 @@
+[[[https://github.com/nens/threedi-qgis-plugin/blob/master/icon.png|alt="3Di Logo"|height=182px|width=210px]]](https://3di.nu)
