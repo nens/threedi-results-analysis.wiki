@@ -18,11 +18,15 @@ The graph tool is for visualizing time series. Click on the tool button to open 
 * v2 views
 * (sewerage views)
 
-The graph tool uses `pyqtgraph`. This means it has built-in support for adjusting the axes and also for exporting to various formats. Right-click on the graph to see the options.
+The graph tool uses `pyqtgraph` which has built-in support for adjusting the axes and also for exporting to various formats. Right-click on the graph to see the options.
 
 ### Toolbox
 
-The toolbox contains several scripts.
+The toolbox contains several custom scripts:
+
+* `calc_manhole_statistics.py`: calculate statistics on manholes and connection nodes
+* `calc_structure_statistics.py`: calculate statistics on structures
+* `generate_netcdf_layer.py`: calculate netCDF layer again if you haven't done so
 
 ### Side views
 
