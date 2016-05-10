@@ -8,7 +8,7 @@ You can access the plugin functionality via the plugin menu in QGIS, or, via the
 
 ### Adding data sources
 
-For most use cases you will want to add data sources. To do so click on the 'add 3Di results' button and select your Spatialite and netCDF files. The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information. The netCDF also requires an `id_mapping.json` file (maps Spatialite to netCDF).
+For most use cases you will want to add data sources. To do so click on the 'add 3Di results' button and select your Spatialite and netCDF files. The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information. The netCDF also requires a corresponding `id_mapping.json` file (maps Spatialite to netCDF).
 
 ### Graph
 
