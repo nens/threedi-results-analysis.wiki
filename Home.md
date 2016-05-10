@@ -2,8 +2,7 @@
 
 ## Installation
 
-Releases of the plugin are available at the Lizard QGIS repository. To add the plugin open QGIS and via the menu bar go to `Plugins > Manage And Install Plugins... > Settings`. Add ``https://plugins.lizard.net/plugins.xml`` and reload. Install the plugin by selecting ThreeDiToolbox. New versions of the plugin are upgradeable via the same menu.
-
+Releases of the plugin are available at the Lizard QGIS plugin repository. To add the plugin open QGIS and via the menu bar go to `Plugins > Manage And Install Plugins... > Settings`. Add ``https://plugins.lizard.net/plugins.xml`` and reload. Install the plugin by selecting ThreeDiToolbox. New versions of the plugin are upgradeable via the same menu.
 
 ## How to use
 
