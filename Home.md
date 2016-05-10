@@ -18,4 +18,4 @@ The graph tool is for visualizing timeseries. Click on the tool to open it in a 
 * v2 views
 * (sewerage views)
 
-The graph tool uses pyqtgraph. This means it has built-in support for adjusting the axes and also for exporting to various formates. Right-click on the graph to see the options.
+The graph tool uses pyqtgraph. This means it has built-in support for adjusting the axes and also for exporting to various formats. Right-click on the graph to see the options.
