@@ -1,4 +1,4 @@
-3Di Toolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information on 3Di see: http://www.3di.nu/
+3Di Toolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information about 3Di see: http://www.3di.nu/
 
 ## How to use
 
