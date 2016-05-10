@@ -4,4 +4,6 @@ ThreeDiToolbox is a QGIS plugin for working with 3Di models and netCDF results. 
 
 ![threeditoolbox_icons_menu](https://github.com/nens/threedi-qgis-plugin/blob/master/wiki/threeditoolbox_icons_menu.png)
 
-You can access the plugin functionality via the plugin menu in QGIS or via the buttons on the toolbar (see screenshot above).
+You can access the plugin functionality via the plugin menu in QGIS, or, via the buttons on the toolbar (see screenshot above). The buttons on the toolbar are respectively for: (1) about information, (2) adding 3Di results (datasources), (3) opening the toolbox, (4) opening the graph tool, (5) opening the sideview tool.
+
+For most use cases you will want to add datasources. To do so click on the 'add 3Di results' button and select your spatialite and netCDF files. The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information.
