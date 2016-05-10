@@ -1,21 +1,33 @@
-ThreeDiToolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information on 3Di see: http://www.3di.nu/
+3Di Toolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information on 3Di see: http://www.3di.nu/
 
 ## How to use
 
 ![threeditoolbox_icons_menu](https://github.com/nens/threedi-qgis-plugin/blob/master/wiki/threeditoolbox_icons_menu.png)
 
-You can access the plugin functionality via the plugin menu in QGIS, or, via the buttons on the toolbar (see screenshot above). The buttons on the toolbar are respectively for: (1) about information, (2) adding 3Di results (datasources), (3) opening the toolbox, (4) opening the graph tool, (5) opening the sideview tool.
+You can access the plugin functionality via the plugin menu in QGIS, or, via the buttons on the toolbar (see screen shot above). The buttons on the toolbar are respectively for: (1) about information, (2) adding 3Di results (data sources), (3) opening the toolbox, (4) opening the graph tool, (5) opening the side view tool.
 
-### Adding datasources
+### Adding data sources
 
-For most use cases you will want to add datasources. To do so click on the 'add 3Di results' button and select your spatialite and netCDF files. The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information.
+For most use cases you will want to add data sources. To do so click on the 'add 3Di results' button and select your Spatialite and netCDF files. The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information.
 
 ### Graph
 
-The graph tool is for visualizing timeseries. Click on the tool to open it in a dock. You can now select features on the map if you have an active layer and add them to the graph. Multiple features are supported. The following layers are supported:
+The graph tool is for visualizing time series. Click on the tool button to open it in a dock. You can now select features on the map if you have an active layer and add them to the graph using the **Voeg toe** button. Multiple features are supported. The following layers are supported:
 
 * the network layers generated from the netCDF
 * v2 views
 * (sewerage views)
 
-The graph tool uses pyqtgraph. This means it has built-in support for adjusting the axes and also for exporting to various formats. Right-click on the graph to see the options.
+The graph tool uses `pyqtgraph`. This means it has built-in support for adjusting the axes and also for exporting to various formats. Right-click on the graph to see the options.
+
+### Toolbox
+
+The toolbox contains several scripts.
+
+### Side views
+
+Currently side views only work if you have loaded a Spatialite _and_ a netCDF (see [Adding data sources](https://github.com/nens/threedi-qgis-plugin/wiki#adding-datasources)). Extra note: for now side views only work for pipes.
+
+1. Click on the side view button to open the side view tool. This will generate the necessary layers. 
+2. Click on **Kies sideview traject** and click on the pipes. You can select a start and end location now and the tool will draw a path.
+3. Use the slider in the toolbar to view the side view values through time.
