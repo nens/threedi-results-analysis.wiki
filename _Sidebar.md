@@ -3,4 +3,4 @@
 # 3Di Toolbox
 
 * [[Home]]
-* [How to use](https://github.com/nens/threedi-qgis-plugin/wiki#how-to-use)
+  * [How to use](https://github.com/nens/threedi-qgis-plugin/wiki#how-to-use)
