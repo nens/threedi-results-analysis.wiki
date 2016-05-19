@@ -12,11 +12,16 @@ You can access the plugin functionality via the plugin menu in QGIS, or, via the
 
 ### Adding data sources
 
-For most use cases you will want to add data sources. To do so click on the 'add 3Di results' button and select your Spatialite and netCDF files. The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information. The netCDF also requires a corresponding `id_mapping.json` file (maps Spatialite to netCDF).
+For most use cases you will want to add data sources:
+
+1. Click on the **Selecteer 3di resultaten** button.
+2. Select and load your Spatialite and netCDF files.
+
+The plugin can automatically generate the network layers from the netCDF and add it to the map if you select a netCDF with geometry information. The netCDF also requires a corresponding `id_mapping.json` file (maps Spatialite to netCDF).
 
 ### Graph
 
-The graph tool is for visualizing time series. Click on the tool button to open it in a dock. You can now select features on the map if you have an active layer and add them to the graph using the **Voeg toe** button. Multiple features are supported. The following layers are supported:
+The graph tool is for visualizing time series. Click on the graph tool button to open it in a dock. You can now select features on the map if you have an active layer and add them to the graph using the **Voeg toe** button. Multiple features are supported. The following layers are supported:
 
 * the network layers generated from the netCDF
 * v2 views
