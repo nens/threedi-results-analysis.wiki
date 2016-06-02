@@ -39,8 +39,8 @@ The toolbox contains several custom scripts:
 
 ### Side view
 
-Currently side views only work if you have loaded a Spatialite _and_ a netCDF (see [Adding data sources](#adding-data-sources)).
+Currently side views only work if you have loaded a Spatialite _and_ a netCDF (see [Adding data sources](#adding-data-sources)). Make sure you generate a new set of lines and nodes from the netCDF after selection.
 
 1. Click on the side view button to open the side view tool. This will generate the necessary layers.
-2. Click on **Kies sideview traject** and click on a feature to select a start location. Click on another feature to select an end location and the tool will draw a path. Note: works best on pipes for now.
+2. Click on **Kies sideview traject** and click on a feature to select a start location. Click on another feature to select an end location and the tool will draw a path. Note: in channels is still a bug related to the length
 3. Use the slider in the toolbar to view the water level through time.
