@@ -5,6 +5,7 @@
 Releases of the plugin are available at the Lizard QGIS plugin repository. To add the plugin open QGIS and via the menu bar go to `Plugins > Manage And Install Plugins... > Settings`. Add ``https://plugins.lizard.net/plugins.xml`` and reload. Install the plugin by selecting ThreeDiToolbox. New versions of the plugin are upgradeable via the same menu.
 
 The plugin works with QGIS 2.8 and up, it is recommended to use the latest version of the 2.8 or 2.14 releases (the plugin is tested against these versions).
+
 Under Windows, it is recommended to use 64-bit version of QGIS (a compiled 64-bit version of the netCDF library is included. For the 32-bit version of QGIS you have to install/ compile a version of the python netCDF library under QGIS yourself). 
 
 ## How to use
