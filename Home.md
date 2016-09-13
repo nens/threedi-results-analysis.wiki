@@ -35,6 +35,60 @@ The graph tool uses `pyqtgraph` which has built-in support for adjusting the axe
 
 ### Toolbox
 
+### Sufhyd Import
+
+Sufhyd is a Dutch standardized format for transfering data of sewersystems for hydraulic analyses. 
+
+The Sufhyd import can be found in the toolbox under 'Stap 2: Data conversie en inlezen'. After opening the tool,  select a sufhyd file and the database to import the data into. The database selection is based on the database links you have created in QGIS. To add a Postgres database connection, first go to the left toolbar in QGIS and select the Elefant. To add a Sqlite database, select the feather.
+
+Make sure you use an (empty) database created by the 3di commandline Turtle tools (otherwise the database will not be recognized by 3di). 
+
+Below a list of objecttypes that are parsed by the import. Some objects are ignored (there will be a warning about this in the logfile). Also some fields are ignored by the import, also this will be mentioned in the logfile if data is found.
+
+After the import a message will be showed with a summary of the number of data errors and warnings. A more detailed summary can be found in the QGIS log (in the right-below corner of QGIS) and a full log can be found in the same directory as original sufhyd under the name 'import_sufhyd.log'.
+
+List of parsed objects:
+- Manhole (*KNP)
+  - The number of inhabitants will be added as Impervious surface
+  - Attention: the shape of the manhole is refered as 'round', 'square' and 'rectangle'
+- Pipe (*LEI)
+  - The number of inhabitants will be added as Impervious surface
+- Pumpstation (*GEM)
+  - If multiple stages are defined, this will be transformed into seperate pumpstations. Up to 10 stages are supported
+- Weir (*OVS)
+  - Flow direction (str_rch) is translated into discharge coefficients with a value of 0
+  - An end node with boundary condition is not (yet) automatically added.  
+- Orifice (*DRL)
+  - Flow direction (str_rch) is translated into discharge coefficients with a value of 0
+- Boundary (*UIT)
+  - The waterlevel will be the average definition is taken (bws_gem), if not present the summer waterlevel is used and otherwise the winter waterlevel.
+- Extra manhole storage (*BOP)
+  - The defined storage area is added to a manhole on the bottomlevel of the manhole. The defined bottom_level of the storage (niv_001) is ignored.
+  - Only one storage area is supported
+- Drainage area/ Impervious surface (*AFV)
+  - 
+- Linkage nodes (*KPG)
+  - The 'fictive' linkages (with typ_gkn == 01) are ignored, only real nodes are combined.
+  - The second node (ide_kn2) is removed. Impervious surfaces and pipes linked to the removed node are redirected to the first node. Extra manhole storage will be lost. 
+
+### Guess indicators
+
+Guess indicators will 'guess' for values based on other values.
+
+The tool can be found in the toolbox under 'stap 3 - schematisatie bewerken'. After opening, the database can be selected. The database selection is based on the database links you have created in QGIS. To add a Postgres database connection, first go to the left toolbar in QGIS and select the Elefant. To add a Sqlite database, select the feather.
+
+Currently supported are:
+- Pipe friction:
+  Guess friction based on pipe material.
+- Manhole indicator:
+  Add flag to manhole if it is pumpstation basin, an boundary or just a manhole.
+- Manhole area.
+  Calculates the connectionnode storage area based on the shape, length and with of a manhole
+
+The processing can be performed only for the fields that are empty or overwrite the current values (the guess manhole area can only be used on empty fields).
+
+### Other tools
+
 The toolbox contains several custom scripts:
 
 * `calc_manhole_statistics.py`: calculate statistics on manholes and connection nodes
