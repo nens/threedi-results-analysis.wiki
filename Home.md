@@ -50,7 +50,7 @@ After the import a message will be showed with a summary of the number of data e
 List of parsed objects:
 - Manhole (*KNP)
   - The number of inhabitants will be added as Impervious surface
-  - Attention: the shape of the manhole is refered as 'round', 'square' and 'rectangle'
+  - Attention: the shape of the manhole is refered as 'rnd' = round, 'sqr' = square and 'rect' = rectangle
 - Pipe (*LEI)
   - The number of inhabitants will be added as Impervious surface
 - Pumpstation (*GEM)
