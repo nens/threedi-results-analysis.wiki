@@ -1,5 +1,12 @@
 3Di Toolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information about 3Di see: http://www.3di.nu/ or https://3diwatermanagement.com/
 
+**The 3Di Toolbox only works for:**
+- QGIS 2.18 (until february 2019)
+- QGIS 3.x (after february 2019)
+- 64-bit version of QGIS (see below for more details)
+- 3Di v2 results
+
+
 ## Installation
 
 Until february 2019 the plugin works with QGIS 2.18 (the plugin is tested against these versions).
@@ -13,9 +20,6 @@ The installation can be done in two ways:
 **2) In case you do have the 3Di Toolbox and want to upgrade to the latest version:**
 - 2a: first try to upgrade through the QGIS plugin manager (in QGIS via menu bar go to `Plugins > Manage And Install Plugins'. Then select the 3Di Toolbox and click 'Upgrade plugin')
 - 2b: if 2a does not work, then manually delete the ThreeDiToolbox folder from 'C:/Users/<user.name'/.qgis2/python/plugins/' and try 1a
-
-Until february 2019 the plugin works with QGIS 2.18 (the plugin is tested against these versions).
-From february 2019 the plugin works with QGIS 3.x (the plugin is tested against these versions).
 
 Under Windows, it is recommended to use 64-bit version of QGIS (a compiled 64-bit version of the netCDF library is included. For the 32-bit version of QGIS you have to install/ compile a version of the python netCDF library under QGIS yourself). 
 
