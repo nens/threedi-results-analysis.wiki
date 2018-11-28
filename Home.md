@@ -8,6 +8,7 @@ From february 2019 the plugin works with QGIS 3.x (the plugin is tested against 
 The installation can be done in two ways:
 
 **1) In case you do not have the 3Di Toolbox and want to have the latest version:** Releases of the plugin are available at the Lizard QGIS plugin repository. To add the plugin open QGIS and via the menu bar go to `Plugins > Manage And Install Plugins'. Go to 'Settings' ('extra' in Dutch version). Add a plugin repository ('plug-in opslagplaatsen' in Dutch) with name: 'Lizard' and URL: ``https://plugins.lizard.net/plugins.xml`` and reload. Go to 'all' and install the plugin by selecting '3di toolbox'.
+
 **2) In case you do have the 3Di Toolbox and want to upgrade to the latest version:**
 - 2a: first try to upgrade through the QGIS plugin manager (in QGIS via menu bar go to `Plugins > Manage And Install Plugins'. Then select the 3Di Toolbox and click 'Upgrade plugin')
 - 2b: if 2a does not work, then manually delete the ThreeDiToolbox foler from 'C:/Users/<user.name'/.qgis2/python/plugins/' and try again 2a
