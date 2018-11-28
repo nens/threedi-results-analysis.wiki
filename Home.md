@@ -12,7 +12,7 @@ The installation can be done in two ways:
 
 **2) In case you do have the 3Di Toolbox and want to upgrade to the latest version:**
 - 2a: first try to upgrade through the QGIS plugin manager (in QGIS via menu bar go to `Plugins > Manage And Install Plugins'. Then select the 3Di Toolbox and click 'Upgrade plugin')
-- 2b: if 2a does not work, then manually delete the ThreeDiToolbox foler from 'C:/Users/<user.name'/.qgis2/python/plugins/' and try 1a
+- 2b: if 2a does not work, then manually delete the ThreeDiToolbox folder from 'C:/Users/<user.name'/.qgis2/python/plugins/' and try 1a
 
 Until february 2019 the plugin works with QGIS 2.18 (the plugin is tested against these versions).
 From february 2019 the plugin works with QGIS 3.x (the plugin is tested against these versions).
