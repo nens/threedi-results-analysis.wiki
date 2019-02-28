@@ -26,7 +26,7 @@ The installation can be done in two ways (please get the 64bit QGIS from qgis.or
   * QGIS3 plugin folder = 'C:/Users/<user.name>/AppData/Romaing/QGIS/QGIS3/profiles/default/python/plugins/'
 
 
-Under Windows, it is recommended to use 64-bit version of QGIS (a compiled 64-bit version of the netCDF library is included. For the 32-bit version of QGIS you have to install/ compile a version of the python netCDF library under QGIS yourself). 
+Under Windows, it is recommended to use 64-bit version of QGIS (a compiled 64-bit version of the netCDF library  is included. For the 32-bit version of QGIS you have to install/ compile a version of the python netCDF library under QGIS yourself). 
 
 ## How to use
 
