@@ -8,6 +8,7 @@
 
 
 ## Installation
+_you can have QGIS2 and QGIS3 on your system at the same time._
 
 Until february 2019 the plugin works with QGIS 2.18 (ThreeDiToolbox [v1.6 and sooner] is tested against windows7, windows10, Linux16.04.
 From february 2019 the plugin works with QGIS 3.4.5 (ThreeDiToolbox [v1.8 and later] is tested against windows7, windows10, Linux16.04, Linux18.04.
