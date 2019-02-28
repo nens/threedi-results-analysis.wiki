@@ -21,10 +21,10 @@ The installation can be done in two ways (please get the 64bit QGIS from qgis.or
 
 **2) In case you do have the 3Di Toolbox and want to upgrade to the latest version:**
 - 2a: first try to upgrade through the QGIS plugin manager (in QGIS via menu bar go to `Plugins > Manage And Install Plugins'. Then select the 3Di Toolbox and click 'Upgrade plugin')
-- 2b: if 2a does not work, then manually delete the ThreeDiToolbox folder from 
-QGIS2= 'C:/Users/<user.name>/.qgis2/python/plugins/'
-QGIS3= 'C:/Users/<user.name>/AppData/Romaing/QGIS/QGIS3/profiles/default/python/plugins/'
-and try 1a
+- 2b: if 2a does not work, then manually delete the ThreeDiToolbox folder from plugin folder and try 1a
+QGIS2 plugin folder = 'C:/Users/<user.name>/.qgis2/python/plugins/' 
+QGIS3 plugin folder = 'C:/Users/<user.name>/AppData/Romaing/QGIS/QGIS3/profiles/default/python/plugins/'
+
 
 Under Windows, it is recommended to use 64-bit version of QGIS (a compiled 64-bit version of the netCDF library is included. For the 32-bit version of QGIS you have to install/ compile a version of the python netCDF library under QGIS yourself). 
 
