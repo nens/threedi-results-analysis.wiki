@@ -2,7 +2,7 @@
 
 **The 3Di Toolbox only works for:**
 - QGIS 2.18 (until february 2019)
-- QGIS 3.x (after february 2019)
+- QGIS 3.4.5 (LTR after february 2019)
 - 64-bit version of QGIS (see below for more details)
 - 3Di v2 results
 
@@ -10,7 +10,7 @@
 ## Installation
 
 Until february 2019 the plugin works with QGIS 2.18 (the plugin is tested against these versions).
-From february 2019 the plugin works with QGIS 3.x (the plugin is tested against these versions).
+From february 2019 the plugin works with QGIS 3.4.5 (the plugin is tested against these versions (windows7, windows10, Linux16.04, Linux18.04).
 
 The installation can be done in two ways:
 
