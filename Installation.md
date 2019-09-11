@@ -1,0 +1,35 @@
+## Installation
+
+#### 1. Download and install Qgis 3.4 Long Term Release 64 bit. 
+
+You can download QGIS 3.4 from https://qgis.org/en/site/forusers/download.html. Make sure to download the **Long Term Release QGIS Standalone Installer Version 3.4 (64 bit)**, see the screenshot below, and follow its instructions.
+
+<image download_qgis_windows.png>
+
+#### 2. Install the 3Di Toolbox plugin
+
+Start QGIS and open the plugin-manager under "Plugins" > "Manage and Install Plugins".
+
+<image Manage_install_plugins.png>
+
+Go to "Settings" and add a new plugin-repository with name: "lizard" and URL: `https://plugins.lizard.net/plugins.xml`. After adding the repository press "Reload all Repositories".
+
+<image Add_repository_details>
+
+Now under "All" the 3Di Toolbox plugin should appear. Press "Install Plugin" and wait for it to finish.
+
+<image Install_plugin.png>
+
+
+## Upgrading to the latest version
+
+If already have 3Di Toolbox installed and you want to upgrade 3Di Toolbox to the latest version, you should follow the instructions depending on your situation:
+
+* Qgis 3.4 and ThreediToolbox 1.11 or higher: use the QGIS plugin-manager, select 3Di Toolbox and press "Upgrade".
+
+* Qgis 3.4 and ThreediToolbox 1.10 or lower: manually remove the plugin-folder from your computer. It should be located under 'C:/Users/<user.name>/AppData/Romaing/QGIS/QGIS3/profiles/default/python/plugins/'. After you removed the folder, follow the above instructions [Install the 3Di Toolbox plugin](https://github.com/nens/ThreeDiToolbox/wiki/_new#2-install-the-3di-toolbox-plugin) 
+
+* If you are still running on QGIS 2.18 or lower: follow the installation instructions above for Qgis 3.4: https://github.com/nens/ThreeDiToolbox/wiki/_new#installation
+
+
+## Troubleshooting
