@@ -4,22 +4,21 @@
 
 You can download QGIS 3.4 from https://qgis.org/en/site/forusers/download.html. Make sure to download the **Long Term Release QGIS Standalone Installer Version 3.4 (64 bit)**, see the screenshot below, and follow its instructions.
 
-<image download_qgis_windows.png>
+![Download qgis windows](https://github.com/nens/ThreeDiToolbox/blob/master/doc/wiki/images/download_qgis_windows.png)
 
 #### 2. Install the 3Di Toolbox plugin
 
 Start QGIS and open the plugin-manager under "Plugins" > "Manage and Install Plugins".
 
-<image Manage_install_plugins.png>
+![Manage and install plugins](https://github.com/nens/ThreeDiToolbox/blob/master/doc/wiki/images/Manage_install_plugins.png)
 
 Go to "Settings" and add a new plugin-repository with name: "lizard" and URL: `https://plugins.lizard.net/plugins.xml`. After adding the repository press "Reload all Repositories".
 
-<image Add_repository_details>
+![Add repository](https://github.com/nens/ThreeDiToolbox/blob/master/doc/wiki/images/Add_repository_details.png)
 
 Now under "All" the 3Di Toolbox plugin should appear. Press "Install Plugin" and wait for it to finish.
 
-<image Install_plugin.png>
-
+![Install plugin](https://github.com/nens/ThreeDiToolbox/blob/master/doc/wiki/images/Install_plugin.png)
 
 ## Upgrading to the latest version
 
@@ -33,3 +32,11 @@ If already have 3Di Toolbox installed and you want to upgrade 3Di Toolbox to the
 
 
 ## Troubleshooting
+
+#### How do I see whic QGIS version is installed?
+
+Under "Help" > "About" you can find details about the installed QGIS version.
+
+#### How do I see which 3Di Toolbox version is installed?
+
+Either in the plugin-manager of Qgis under "Plugins" > "Manage and Install Plugins" or press the "3Di About" button. 
