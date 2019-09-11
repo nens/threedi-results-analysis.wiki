@@ -23,11 +23,11 @@ Now under "All" the 3Di Toolbox plugin should appear. Press "Install Plugin" and
 
 ## Upgrading to the latest version
 
-If already have 3Di Toolbox installed and you want to upgrade 3Di Toolbox to the latest version, you should follow the instructions depending on your situation:
+If already have 3Di Toolbox installed and you want to upgrade 3Di Toolbox to the latest version, you should follow the instructions depending on your version of QGIS and 3Di Toolbox.
 
-* Qgis 3.4 and ThreediToolbox 1.11 or higher: use the QGIS plugin-manager, select 3Di Toolbox and press "Upgrade".
+* Qgis 3.4 with ThreediToolbox 1.11 or higher: use the QGIS plugin-manager under "Plugins" > "Manage and Install Plugins", select "3Di Toolbox" and press "Upgrade".
 
-* Qgis 3.4 and ThreediToolbox 1.10 or lower: manually remove the plugin-folder from your computer. It should be located under 'C:/Users/<user.name>/AppData/Romaing/QGIS/QGIS3/profiles/default/python/plugins/'. After you removed the folder, follow the above instructions [Install the 3Di Toolbox plugin](https://github.com/nens/ThreeDiToolbox/wiki/_new#2-install-the-3di-toolbox-plugin) 
+* Qgis 3.4 with ThreediToolbox 1.10 or lower: manually remove the plugin-folder from your computer. It should be located under 'C:/Users/<user.name>/AppData/Roaming/QGIS/QGIS3/profiles/default/python/plugins/'. After you removed the folder, follow the above instructions [Install the 3Di Toolbox plugin](https://github.com/nens/ThreeDiToolbox/wiki/_new#2-install-the-3di-toolbox-plugin) 
 
 * If you are still running on QGIS 2.18 or lower: follow the installation instructions above for Qgis 3.4: https://github.com/nens/ThreeDiToolbox/wiki/_new#installation
 
