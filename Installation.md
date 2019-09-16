@@ -33,10 +33,18 @@ If already have 3Di Toolbox installed and you want to upgrade 3Di Toolbox to the
 
 ## Troubleshooting
 
-#### How do I see whic QGIS version is installed?
+#### How do I see which QGIS version is installed?
 
 Under "Help" > "About" you can find details about the installed QGIS version.
 
 #### How do I see which 3Di Toolbox version is installed?
 
 Either in the plugin-manager of Qgis under "Plugins" > "Manage and Install Plugins" or press the "3Di About" button. 
+
+#### Missing setuptools/pip3 error
+
+If you get the error message <Error message> you are missing the dependencies `python3-setuptools` and/or `python3-pip` from your QGIS installation. This is likely due to having QGIS installed via the OSGeo4W Network Installer. These packages are not installed via this installer by default. There are two ways to solve this problem:
+
+1. Reinstall QGIS3.4 via the QGIS3.4 Standalone Installer, see [installation instructions above](https://github.com/nens/ThreeDiToolbox/wiki/Installation#installation-for-windows).
+
+2. Install the required packages via the OSGeo4W Network Installer:
