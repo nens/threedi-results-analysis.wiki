@@ -1,4 +1,4 @@
-## Installation
+## Installation for Windows
 
 #### 1. Download and install Qgis 3.4 Long Term Release 64 bit. 
 
