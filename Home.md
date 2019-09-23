@@ -8,25 +8,7 @@
 
 
 ## Installation
-_you can have QGIS2 and QGIS3 on your system at the same time._
-
-Until february 2019 the plugin works with QGIS 2.18 (ThreeDiToolbox [v1.6 and sooner] is tested against windows7, windows10, Linux16.04.
-From february 2019 the plugin works with QGIS 3.4.5 (ThreeDiToolbox [v1.8 and later] is tested against windows7, windows10, Linux16.04, Linux18.04.
-
-
-The installation can be done in two ways:
-
-**1) In case you do not have the 3Di Toolbox and want to have the latest version:** 
-- 1a: Releases of the plugin are available at the Lizard QGIS plugin repository. To add the plugin open QGIS and via the menu bar go to `Plugins > Manage And Install Plugins'. Go to 'Settings' ('extra' in Dutch version). Add a plugin repository ('plug-in opslagplaatsen' in Dutch) with name: 'Lizard' and URL: ``https://plugins.lizard.net/plugins.xml`` and reload. Go to 'all' and install the plugin by selecting '3di toolbox'.
-
-**2) In case you do have the 3Di Toolbox and want to upgrade to the latest version:**
-- 2a: first try to upgrade through the QGIS plugin manager (in QGIS via menu bar go to `Plugins > Manage And Install Plugins'. Then select the 3Di Toolbox and click 'Upgrade plugin')
-- 2b: if 2a does not work, then manually delete the ThreeDiToolbox folder from plugin folder and try 1a
-  * QGIS2 plugin folder = 'C:/Users/<user.name>/.qgis2/python/plugins/'
-  * QGIS3 plugin folder = 'C:/Users/<user.name>/AppData/Romaing/QGIS/QGIS3/profiles/default/python/plugins/'
-
-
-Under Windows, it is recommended to use 64-bit version of QGIS (a compiled 64-bit version of the netCDF library  is included. For the 32-bit version of QGIS you have to install/ compile a version of the python netCDF library under QGIS yourself). 
+See the [installation page](https://github.com/nens/ThreeDiToolbox/wiki/Installation) for installation instructions.
 
 ## How to use
 
