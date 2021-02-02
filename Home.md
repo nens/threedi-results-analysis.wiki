@@ -1,8 +1,7 @@
 3Di Toolbox is a QGIS plugin for working with 3Di models and netCDF results. For more information about 3Di see https://3diwatermanagement.com/
 
 **The 3Di Toolbox only works for:**
-- QGIS 3.10.* (LTR until february 2021)
-- QGIS 3.16. (LTR after february 2021)
+- QGIS LTR
 - 64-bit version of QGIS (see below for more details)
 - 3Di v2 results
 
